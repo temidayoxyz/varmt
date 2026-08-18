@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Varmt Sauna House</title>
+  <meta name="description" content="Write to the sauna house, hire the smoke cabin, or ask about the quiet hours. Varmt, Meripuistotie 8, Helsinki." />
+  <meta property="og:title" content="Contact — Varmt Sauna House" />
+  <meta property="og:image" content="/varmt/og-image.svg" />
+  <link rel="icon" type="image/svg+xml" href="/varmt/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Figtree:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header id="site-header" data-page="contact"></header>
+
+  <main>
+    <section class="page-hero page-hero-contact">
+      <p class="kicker">Contact</p>
+      <h1>Write to us.<br /><em>The fire answers.</em></h1>
+      <p class="lede">Questions about visits, group hires, or the private smoke cabin — leave a note and the keeper will reply within a day.</p>
+    </section>
+
+    <section class="contact-grid section">
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required autocomplete="name" />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required autocomplete="email" />
+        </div>
+        <div class="field">
+          <label for="topic">Topic</label>
+          <select id="topic" name="topic">
+            <option>General question</option>
+            <option>Private smoke cabin hire</option>
+            <option>Group visits</option>
+            <option>Lost property</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button class="btn btn-ember" type="submit">Send the note</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <aside class="contact-side">
+        <div class="side-card">
+          <p class="kicker">The house</p>
+          <p><strong>Varmt saunaseura</strong><br />Meripuistotie 8<br />00250 Helsinki, Finland</p>
+        </div>
+        <div class="side-card">
+          <p class="kicker">Phone</p>
+          <p><a href="tel:+358504122860">+358 50 412 2860</a><br />08:00 — 20:00</p>
+        </div>
+        <div class="side-card">
+          <p class="kicker">Post</p>
+          <p><a href="mailto:moi@varmt.fi">moi@varmt.fi</a><br />for hire requests and long letters</p>
+        </div>
+        <div class="side-card side-card-img">
+          <img src="/varmt/img/winter-dock.jpg" alt="Bather with a towel on the winter dock" />
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script type="module" src="/src/pages/contact.js"></script>
+</body>
+</html>
