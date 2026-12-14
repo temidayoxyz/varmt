@@ -13,28 +13,26 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Figtree:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
 </head>
-<body>
+<body class="page-home">
   <header id="site-header" data-page="home"></header>
 
   <main>
     <!-- HERO -->
-    <section class="hero">
-      <div class="hero-media">
-        <img src="/varmt/img/hero-sauna.jpg" alt="Warm timber interior of a Finnish sauna, steam drifting through low light" width="1800" height="1350" />
-        
-      </div>
+    <section class="hero hero-temp-first">
       <div class="hero-content">
-        
         <h1>Come in from<br /><em>the cold.</em></h1>
         <p class="lede">Helsinki, on the water, since 1967. Wood-fired löyly, a slow plunge into the Baltic, and long quiet hours on warm benches. Varmt is the sauna house at the end of the pier — open every day of the year.</p>
         <div class="hero-actions">
           <a class="btn btn-ember" href="/varmt/visit.html">Plan your visit</a>
           <a class="btn btn-ghost" href="/varmt/rituals.html">The rituals</a>
         </div>
+        <div class="hero-temp" aria-label="Current sauna temperature">
+          <span class="temp-big">86°</span>
+          <span class="temp-cap">löyly<br />right now</span>
+        </div>
       </div>
-      <div class="hero-temp" aria-label="Current sauna temperature">
-        <span class="temp-big">86°</span>
-        <span class="temp-cap">löyly<br />right now</span>
+      <div class="hero-media">
+        <img src="/varmt/img/hero-sauna.jpg" alt="Warm timber interior of a Finnish sauna, steam drifting through low light" width="1800" height="1350" />
       </div>
     </section>
 
