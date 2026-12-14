@@ -37,7 +37,7 @@ a { color: inherit; }
 
 h1, h2, h3 { font-family: var(--font-display); font-weight: 400; line-height: 1.08; }
 
-h1 em, h2 em { font-style: italic; color: var(--ember); }
+h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
 
 ::selection { background: var(--ember); color: var(--cream); }
 
@@ -97,10 +97,9 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
 
 .brand-name sup {
   font-family: var(--font-body);
-  font-size: 0.6rem;
+  font-size: 0.75rem;
   color: var(--ice);
   letter-spacing: 0.18em;
-  text-transform: uppercase;
   margin-left: 0.4rem;
 }
 
@@ -116,7 +115,6 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
   text-decoration: none;
   font-size: 0.82rem;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: var(--cream-dim);
   padding: 0.3rem 0;
   position: relative;
@@ -212,7 +210,6 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
   font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   padding: 0.95rem 2rem;
   border: 1px solid transparent;
   cursor: pointer;
@@ -274,7 +271,7 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(23, 19, 16, 0.92) 0%, rgba(23, 19, 16, 0.35) 55%, rgba(23, 19, 16, 0.5) 100%);
+  background: rgba(23,19,16,0.78);
 }
 
 /* Steam drift */
@@ -287,9 +284,8 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
   width: 46vmax;
   height: 46vmax;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(243, 237, 227, 0.14) 0%, rgba(243, 237, 227, 0) 65%);
+  background: none;
   filter: blur(20px);
-  animation: rise 16s linear infinite;
 }
 
 .steam-puff.p1 { left: -8%; animation-delay: 0s; }
@@ -313,9 +309,8 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
 }
 
 .kicker {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.24em;
-  text-transform: uppercase;
   color: var(--ice);
   margin-bottom: 1.1rem;
   font-weight: 600;
@@ -350,9 +345,7 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
   align-items: center;
   justify-content: center;
   -webkit-backdrop-filter: blur(6px);
-  backdrop-filter: blur(6px);
   background: rgba(23, 19, 16, 0.35);
-  animation: pulseTemp 4s ease-in-out infinite;
 }
 
 @keyframes pulseTemp {
@@ -367,9 +360,8 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
 }
 
 .temp-cap {
-  font-size: 0.6rem;
+  font-size: 0.75rem;
   letter-spacing: 0.2em;
-  text-transform: uppercase;
   color: var(--ice);
   margin-top: 0.4rem;
   line-height: 1.5;
@@ -395,7 +387,6 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
   gap: 2.4rem;
   padding: 1.4rem 2rem;
   white-space: nowrap;
-  animation: scrollstrip 30s linear infinite;
 }
 
 @keyframes scrollstrip {
@@ -414,9 +405,8 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
 .tempstop i {
   font-style: normal;
   font-family: var(--font-body);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   letter-spacing: 0.2em;
-  text-transform: uppercase;
   color: var(--ice);
 }
 
@@ -472,7 +462,7 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.7s ease;
+  transition: transform 300ms ease;
 }
 
 .ritual-card:hover .ritual-img img { transform: scale(1.05); }
@@ -506,9 +496,8 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
 .ritual-meta {
   display: block;
   margin: 0 1.6rem;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: var(--ember);
   font-weight: 600;
 }
@@ -543,7 +532,6 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
 .attrib {
   font-size: 0.78rem;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: rgba(243, 237, 227, 0.75);
 }
 
@@ -587,9 +575,8 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
 }
 
 .num-label {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.18em;
-  text-transform: uppercase;
   color: var(--cream-dim);
 }
 
@@ -650,7 +637,7 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
 .cta {
   text-align: center;
   max-width: none;
-  background: linear-gradient(160deg, var(--coal-soft), var(--coal));
+  background: var(--coal-soft);
   border-top: 1px solid var(--line);
 }
 
@@ -669,7 +656,6 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
 
 .page-hero {
   padding: 11rem 2rem 5.5rem;
-  border-bottom: 1px solid var(--line);
   background: var(--coal-soft);
 }
 
@@ -680,9 +666,9 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
 
 .page-hero .lede { max-width: 52ch; }
 
-.page-hero-rituals { background: linear-gradient(180deg, #241009, var(--coal)); }
-.page-hero-visit { background: linear-gradient(180deg, #0D1B22, var(--coal)); }
-.page-hero-contact { background: linear-gradient(180deg, #2A120A, var(--coal)); }
+.page-hero-rituals { background: rgba(36,16,9,0.78); }
+.page-hero-visit { background: rgba(13,27,34,0.78); }
+.page-hero-contact { background: rgba(42,18,10,0.78); }
 
 /* ── Rituals steps ── */
 
@@ -709,7 +695,7 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
   aspect-ratio: 4 / 3;
   object-fit: cover;
   width: 100%;
-  transition: transform 0.7s;
+  transition: transform 300ms;
 }
 
 .step-row:hover .step-img img { transform: scale(1.04); }
@@ -909,12 +895,11 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
   font-family: var(--font-display);
   font-size: 0.9rem;
   padding: 0.5rem 1rem;
-  animation: pulseTemp 3s ease-in-out infinite;
 }
 
 .map-house span {
   font-family: var(--font-body);
-  font-size: 0.6rem;
+  font-size: 0.75rem;
   vertical-align: super;
   opacity: 0.85;
 }
@@ -923,9 +908,8 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
   position: absolute;
   top: 1rem;
   right: 1rem;
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: var(--ice);
   border: 1px solid var(--line);
   padding: 0.4rem 0.7rem;
@@ -1002,9 +986,8 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
 .field { display: grid; gap: 0.4rem; }
 
 .field label {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   letter-spacing: 0.2em;
-  text-transform: uppercase;
   color: var(--ice);
   font-weight: 600;
 }
@@ -1024,7 +1007,7 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
 .field input:focus,
 .field select:focus,
 .field textarea:focus {
-  outline: none;
+  outline: 2px solid var(--accent, currentColor); outline-offset: 2px;
   border-color: var(--ember);
 }
 
@@ -1060,8 +1043,8 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
 
 .reveal {
   opacity: 0;
-  transform: translateY(26px);
-  transition: opacity 0.7s ease, transform 0.7s ease;
+  transform: translateY(12px);
+  transition: opacity 300ms ease, transform 300ms ease;
 }
 
 .reveal.visible {
@@ -1106,9 +1089,8 @@ h1 em, h2 em { font-style: italic; color: var(--ember); }
 }
 
 .footer-col h4 {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   letter-spacing: 0.22em;
-  text-transform: uppercase;
   color: var(--ice);
   margin-bottom: 1rem;
   font-weight: 600;
