@@ -100,14 +100,14 @@ export function renderFooter() {
             <h4>Hours</h4>
             <ul>
               <li><span style="color:var(--cream-dim)">Daily 06:00 — 03:00</span></li>
-              <li><span style="color:var(--cream-dim)">Entry €16 · concession €11</span></li>
+              <li><span style="color:var(--cream-dim)">Entry €16, concession €11</span></li>
             </ul>
           </div>
         </div>
       </div>
       <div class="footer-bottom">
         <span>© 2026 Varmt saunaseura. All rights reserved.</span>
-        <span class="steam-dot">86° löyly · 3° Baltic — the cycle continues</span>
+        <span class="steam-dot">86° löyly, 3° Baltic — the cycle continues</span>
       </div>
     </div>
   `
